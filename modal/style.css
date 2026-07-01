@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.modal{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100dvw;
+    height: 100dvh;
+    background-color: rgb(0,0,0,0.5);
+}
+.caixa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    width: 400px;
+    height: 300px;
+}

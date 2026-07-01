@@ -1,0 +1,46 @@
+span{
+    color: red;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.error{
+    border: 2px solid red;
+}
+.certo{
+    border: 2px solid green;
+    
+}
+input{
+    outline: none;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 500px;
+    background-color: aqua;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+label{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+input{
+    width: 300px;
+}
+
+.botao{
+    margin-top: 40px;
+}
